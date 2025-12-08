@@ -11,6 +11,12 @@ sudo apt install build-essential
 # Install MPI (for programs 7, 8, 9)
 sudo apt install openmpi-bin openmpi-common libopenmpi-dev
 ```
+### Fedora Installation
+```bash
+sudo dnf groupinstall "Development Tools"
+sudo dnf install openmpi openmpi-devel
+export PATH=$PATH:/usr/lib64/openmpi/bin
+```
 
 ## Program 1: Matrix-Vector Multiplication
 
